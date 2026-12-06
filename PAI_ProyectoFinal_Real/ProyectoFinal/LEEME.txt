@@ -1,0 +1,10 @@
+PAI - Instalación completa
+
+1. Guarda una copia de tus archivos y base de datos.
+2. Sustituye el código por config/, public/ y src/ de este ZIP. Conserva la configuración de despliegue de Wasmer que ya funcionaba. La raíz pública debe ser public/.
+3. En el administrador MySQL selecciona migracion e importa migracion.sql. Si quieres empezar de cero, elimina primero las tablas anteriores SOLO después de respaldarlas (aspirantes antes de sus catálogos). El SQL no borra datos.
+4. Conserva las variables DB_HOST, DB_PORT, DB_NAME=migracion, DB_USERNAME y DB_PASSWORD proporcionadas por Wasmer. No publiques las credenciales.
+5. Publica y abre registro.php. Crea una cuenta de prueba, inicia sesión y prueba el CRUD.
+6. Los catálogos incluidos son ejemplos. Usa únicamente datos ficticios: el registro público permite elegir administrador por requisito escolar.
+
+Requiere PHP 8.1+ con PDO MySQL y sesiones. No se ha probado contra el servidor MySQL remoto.
